@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Aliff Lutfi Bin Zulkifli - CV</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+  
+  body {
+    background-color: white;
+    color: black;
+    transition: all 0.3s ease;
+  }
+
+  
+  .dark-mode {
+    background-color: #121212;
+    color: white;
+  }
+
+  button {
+    margin: 10px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background-color: #0056b3;
+  }
+</style>
+
+    </head>
+<body>
+
+    <header class="main-header">
+        <h1>Muhammad Aliff Lutfi Bin Zulkifli</h1>
+        <p>If you want to be someone better, you must step out of your comfort zone.</p>
+    </header>
+
+    <nav class="navigation-bar">
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Work/Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+
+        <section id="about" class="cv-section">
+            <h2>Introduction About Me</h2>
+            <div class="profile-photo-container">
+                <img src="assets/images/gambar_formal.jpg" alt="Professional photo of Aliff Lutfi" class="profile-photo" style="widht:200px;height:200px">
+            </div>
+            <p>
+                Bachelor in information technology (Hons) Motivated and detail-oriented student passionate about technology, coding, and design. I am offering programing skills with various knowledge in data analytics, big data tools, and visualation tool. Fluent in Malay and English and have extraordinary communication skills.
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="education" class="cv-section">
+            <h2>Education</h2>
+            <article class="education-entry">
+                <h3>Maktab Sultan Ismail</h3>
+                <ul>
+                    <li>Academic Achievements:
+                    <br>-Sijil Pelajaran Malaysia (SPM): 7A 2B
+                    <br>-Outstanding Student Award
+                    <br>-Pelajar Dulang Emas (Excellent students)
+                    <br>-participant in Malaysian National Chemistry Quiz 2023
+                    <br>-participant in Syair Asean at an international level
+                    <br>-participant in bio outreach 2023
+                    <br>-participant in bio outreach 2024
+                </li>
+                </ul>
+            </article>
+            <article class="education-entry">
+                <h3>Universiti Teknologi Petronas</h3>
+                <h4>Bachelor in information technology (Hons)</h4>
+                <p>Graduation Year | GPA/CGPA: 3.56/4.00</p>
+                <ul>
+                    <li>Relevant Coursework: Data Structures, Web Programming, Database Systems.</li>
+                    <li>Academic Achievements: Dean's List (2028).</li>
+                    <li>Participant In Osaka Expo Study Tour 2025</li>
+                    <li>Oh My Code 1st runner-up</li>
+                    <li>AHOD F&B for Down To Earth Project</li>
+                    <li>Gold Medal for Malaysian Invention And Innovation Expo 2025</li>
+
+                </ul>
+            </article>
+
+        </section>
+
+        <hr>
+
+        <section id="skills" class="cv-section">
+            <h2>Skills</h2>
+            <div class="skills-list-container">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <ul>
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Python</li>
+                        <li>Visual Basic</li>
+                        <li>C++</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Platforms</h3>
+                    <ol>
+                        <li>Sublime Text</li>
+                        <li>VS Code</li>
+                        <li>Excell</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="experience" class="cv-section">
+            <h2>Work Experience / Projects</h2>
+            <article class="project-entry">
+                <h3>Project Title: UniMover (OhMyCode)</h3>
+                <p>The goal of this project, UniMover, is to develop a dedicated and secure e-hailing mobile application tailored specifically for Universiti Teknologi PETRONAS (UTP) students. The application aims to overcome the limitations of the current informal Telegram-based system by introducing verified driver registration, in-app communication, real-time ride tracking, and secure payment options. UniMover is designed to provide a safe, affordable, and efficient transportation platform that meets the unique needs of UTP students while promoting sustainability through features like carpooling.</p>
+                <ul>
+                    <li>The development of the UniMover application utilizes Visual Studio Code as the primary Integrated Development Environment (IDE) due to its versatility, user-friendly interface, and strong support for various programming extensions. The project is developed using the Visual Basic programming language, which allows for efficient implementation of the application’s backend logic and user interface design</li>
+                    <li>Developed responsive design for mobile and desktop viewing.</li>
+                </ul>
+                
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="contact" class="cv-section">
+            <h2>Contact Information</h2>
+            <p>Email: <a href="mailto:alifflutfi24.com">alifflutfi24@gmail.com</a></p>
+            <p>Phone: +60 19-9687090</p>
+            <p>
+                LinkedIn: 
+                <a href="https://www.linkedin.com/in/aliff-lutfi-9666352a1?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noopener noreferrer">My LinkedIn Profile</a>
+            </p>
+          
+            
+            <a href="assets/zip/cv.zip" download>
+             <button>Download Full Website</button>
+            </a>
+
+            
+            
+
+    <script>
+    document.getElementById("downloadBtn").addEventListener("click", function() {
+    const blob = new Blob([document.documentElement.outerHTML], { type: "text/html" });
+     const link = document.createElement("a");
+     link.href = URL.createObjectURL(blob);
+     link.download = "resume.html";
+    link.click();
+    });
+    
+    </script>
+    
+  <button id="themeBtn">Toggle Dark Mode</button>
+
+  <script>
+    document.getElementById("themeBtn").addEventListener("click", function() {
+      document.body.classList.toggle("dark-mode");
+    });
+  </script>
+
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Muhammad Aliff Lutfi Bin Zulkifli. Built with HTML, CSS, and JavaScript.</p>
+    </footer>
+
+</body>
+</html>
